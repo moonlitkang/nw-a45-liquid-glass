@@ -178,3 +178,12 @@ tools/
 ## 许可
 
 MIT（见 `LICENSE`）。
+
+---
+
+## 联系
+
+- 邮箱：`vkfy4t66tj@privaterelay.appleid.com`
+- Issue：https://github.com/moonlitkang/nw-a45-liquid-glass/issues/new
+
+有问题、建议或想交流，发邮件或提 Issue 都行。
